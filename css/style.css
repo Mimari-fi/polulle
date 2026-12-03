@@ -1,0 +1,15 @@
+/* ===== Polulle – omat tyylit =====
+   Bootstrap hoitaa suurimman osan ulkoasusta.
+   Tänne tulee vain se, mitä Bootstrapin luokilla ei saa. */
+
+/* Ankkurilinkillä hypätessä osion otsikko jäisi tarttuvan navin alle.
+   scroll-margin-top jättää yläreunaan navin korkuisen tyhjän tilan. */
+section[id] {
+  scroll-margin-top: 4.5rem;
+}
+
+/* Pääsisällölle ei piirretä fokusreunusta, kun ohituslinkki siirtää fokuksen sinne.
+   main ei ole painike tai linkki, joten reunus vain hämäisi. */
+main:focus {
+  outline: none;
+}

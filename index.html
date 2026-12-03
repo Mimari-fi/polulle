@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <!-- Viewport: ilman tätä mobiiliselain näyttää sivun pienennettynä työpöytäversiona -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Polulle – Etelä-Suomen päiväreitit: reittiesittelyt, vertailu ja vinkit ennen lähtöä.">
+  <title>Polulle – Etelä-Suomen päiväreitit</title>
+
+  <!-- Bootstrap 5.3.9 CSS CDN:stä. integrity varmistaa, että tiedosto on juuri tämä versio eikä muutettu -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+  <!-- Omat tyylit ladataan Bootstrapin jälkeen, jotta ne voivat ohittaa sen oletukset -->
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Ohituslinkki: näkyy vasta, kun siihen siirrytään Tab-näppäimellä (WCAG 2.4.1) -->
+  <a class="visually-hidden-focusable" href="#sisalto">Siirry sisältöön</a>
+
+  <!-- ===== YLÄOSA JA NAVIGAATIO ===== -->
+  <header class="sticky-top">
+    <!-- navbar-expand-lg: alle 992 px leveydellä linkit piilotetaan hampurilaisvalikkoon -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary" aria-label="Päävalikko">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#esittely">Polulle</a>
+
+        <!-- Hampurilaisnappi. data-bs-target osoittaa valikon id:hen (#mainNav) -->
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Avaa valikko">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Valikko, joka avautuu ja sulkeutuu napista -->
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#esittely">Esittely</a></li>
+            <li class="nav-item"><a class="nav-link" href="#miksi">Miksi päiväretki?</a></li>
+            <li class="nav-item"><a class="nav-link" href="#reitit">Reitit</a></li>
+            <li class="nav-item"><a class="nav-link" href="#vertailu">Vertailu</a></li>
+            <li class="nav-item"><a class="nav-link" href="#ennen-lahtoa">Ennen lähtöä</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== PÄÄSISÄLTÖ ===== -->
+  <!-- tabindex="-1": ohituslinkki voi siirtää fokuksen tänne -->
+  <main id="sisalto" tabindex="-1">
+
+    <!-- Esittely + kuvakaruselli (vaihe 4) -->
+    <section id="esittely" class="container py-5">
+      <h1>Polulle – Etelä-Suomen päiväreitit</h1>
+      <p class="lead">Viisi päiväreittiä, jotka ehtii kiertää aamupäivässä.</p>
+    </section>
+
+    <!-- Miksi päiväretki? – ruudukko (vaihe 4) -->
+    <section id="miksi" class="container py-5">
+      <h2>Miksi päiväretki?</h2>
+      <p>Sisältö tulossa.</p>
+    </section>
+
+    <!-- Reitit – kortit ja modal (vaiheet 4–5) -->
+    <section id="reitit" class="container py-5">
+      <h2>Reitit</h2>
+      <p>Sisältö tulossa.</p>
+    </section>
+
+    <!-- Vertailu – taulukko (vaihe 4) -->
+    <section id="vertailu" class="container py-5">
+      <h2>Reittien vertailu</h2>
+      <p>Sisältö tulossa.</p>
+    </section>
+
+    <!-- Ennen lähtöä – haitari (vaihe 4) -->
+    <section id="ennen-lahtoa" class="container py-5">
+      <h2>Ennen lähtöä</h2>
+      <p>Sisältö tulossa.</p>
+    </section>
+
+  </main>
+
+  <!-- ===== ALAOSA ===== -->
+  <footer class="bg-body-tertiary py-4 mt-5">
+    <div class="container">
+      <p class="mb-1">Polulle – Bootstrap 5 -kurssityö, Digitekniikat 2026.</p>
+      <p class="mb-0 small">Reittitiedot ovat suuntaa-antavia. Tarkista ajantasaiset tiedot luontoon.fi-palvelusta.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrapin JavaScript (sisältää Popperin). Sivun lopussa, jotta HTML latautuu ensin -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+
+  <!-- Omat skriptit -->
+  <script src="js/main.js"></script>
+</body>
+</html>
