@@ -78,6 +78,15 @@ section[id] {
   object-fit: cover;
 }
 
+/* ===== Modalit =====
+   Kuvauslistan otsikot lihavoituna ja omalle rivilleen, sisältö sen alle */
+.route-details dt {
+  font-weight: 600;
+}
+.route-details dd {
+  margin-bottom: 0.75rem;
+}
+
 /* ===== Vertailutaulukko =====
    Pituus ja kesto (3. ja 4. sarake) eivät saa katketa kahdelle riville ("3,9 / km") */
 .route-table td:nth-child(3),

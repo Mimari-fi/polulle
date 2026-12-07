@@ -162,6 +162,12 @@
               </p>
               <p class="card-text">Vanhaa metsää ja jääkauden muovaamia rotkoja. Reitin parhaalta paikalta avautuu näkymä Myllypuron laaksoon.</p>
             </div>
+            <!-- Avaa reitin modalin. Piilotettu teksti erottaa napit ruudunlukijalle -->
+            <div class="card-footer bg-transparent border-0 pt-0 pb-3">
+              <button type="button" class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#modalNuuksio">
+                Lisätietoja<span class="visually-hidden"> reitistä Haukankierros</span>
+              </button>
+            </div>
           </article>
         </div>
 
@@ -181,6 +187,12 @@
                 <span class="small ms-1">4 km · 1–2 h</span>
               </p>
               <p class="card-text">Kuusikoita, karuja mäntykankaita ja kallioseinämiä. Bakunkärrin nuotiopaikalla voi pitää evästauon.</p>
+            </div>
+            <!-- Avaa reitin modalin. Piilotettu teksti erottaa napit ruudunlukijalle -->
+            <div class="card-footer bg-transparent border-0 pt-0 pb-3">
+              <button type="button" class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#modalSipoonkorpi">
+                Lisätietoja<span class="visually-hidden"> reitistä Knutersin kierros</span>
+              </button>
             </div>
           </article>
         </div>
@@ -202,6 +214,12 @@
               </p>
               <p class="card-text">Lyhyt polku Porkkalanniemen rannikkoluonnossa. Matkan varrella avautuu merinäkymiä.</p>
             </div>
+            <!-- Avaa reitin modalin. Piilotettu teksti erottaa napit ruudunlukijalle -->
+            <div class="card-footer bg-transparent border-0 pt-0 pb-3">
+              <button type="button" class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#modalPorkkala">
+                Lisätietoja<span class="visually-hidden"> reitistä Telebergetin polku</span>
+              </button>
+            </div>
           </article>
         </div>
 
@@ -222,6 +240,12 @@
               </p>
               <p class="card-text">Vaihtelevaa maastoa ja nousu Hyypiönkalliolle, josta avautuu näkymä Tapolanjärvelle.</p>
             </div>
+            <!-- Avaa reitin modalin. Piilotettu teksti erottaa napit ruudunlukijalle -->
+            <div class="card-footer bg-transparent border-0 pt-0 pb-3">
+              <button type="button" class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#modalLiesjarvi">
+                Lisätietoja<span class="visually-hidden"> reitistä Hyypiön polku</span>
+              </button>
+            </div>
           </article>
         </div>
 
@@ -241,6 +265,12 @@
                 <span class="small ms-1">3,6 km · 1–2 h</span>
               </p>
               <p class="card-text">Repoveden suosituin reitti: suojaisia järviä, jyrkkiä kallioita, Lapinsalmen riippusilta ja käsin vedettävä lossi.</p>
+            </div>
+            <!-- Avaa reitin modalin. Piilotettu teksti erottaa napit ruudunlukijalle -->
+            <div class="card-footer bg-transparent border-0 pt-0 pb-3">
+              <button type="button" class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#modalRepovesi">
+                Lisätietoja<span class="visually-hidden"> reitistä Ketunlenkki</span>
+              </button>
             </div>
           </article>
         </div>
@@ -425,6 +455,158 @@
       </ul>
     </div>
   </footer>
+
+  <!-- ===== MODALIT (lisäkomponentti) =====
+       Viisi erillistä modalia, yksi per reitti. Sijoitettu mainin ja footerin jälkeen
+       sivun ylimmälle tasolle, kuten Bootstrapin ohje neuvoo (ei z-index-ongelmia).
+       tabindex="-1": Bootstrap voi siirtää fokuksen ikkunaan.
+       aria-labelledby: ruudunlukija lukee ikkunan nimeksi sen otsikon.
+       modal-dialog-scrollable: pitkä sisältö vierittyy ikkunan sisällä. -->
+
+  <!-- Modal: Haukankierros -->
+  <div class="modal fade" id="modalNuuksio" tabindex="-1" aria-labelledby="modalNuuksioLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="modalNuuksioLabel">Haukankierros</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Sulje"></button>
+        </div>
+        <div class="modal-body">
+          <!-- dl = kuvauslista: dt on otsikko, dd sen sisältö -->
+          <dl class="route-details">
+            <dt>Lähtöpaikka</dt>
+            <dd>Haukkalammen pysäköintialueet, Haukkalammentie 30 ja 32, Espoo.</dd>
+            <dt>Kohokohdat</dt>
+            <dd>Vanhat metsät ja jääkauden muovaamat laaksot ja rotkot. Kallioilta avautuu näkymä Myllypuron laaksoon.</dd>
+            <dt>Palvelut</dt>
+            <dd>Kuivakäymälä, nuotiopaikka ja vesipiste Haukkalammella (vesipiste on talvella suljettu). Telttailu vain Mustalammen telttailualueella.</dd>
+            <dt>Huomioi</dt>
+            <dd>Reitti on vaativa, koska korkeuserot ovat suuret. Suositeltu kulkusuunta on myötäpäivään.</dd>
+          </dl>
+          <p class="mb-0"><a href="https://www.luontoon.fi/fi/reitit/haukankierros-espoo-11605">Haukankierros luontoon.fi-palvelussa</a></p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Sulje</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Knutersin kierros -->
+  <div class="modal fade" id="modalSipoonkorpi" tabindex="-1" aria-labelledby="modalSipoonkorpiLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="modalSipoonkorpiLabel">Knutersin kierros</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Sulje"></button>
+        </div>
+        <div class="modal-body">
+          <!-- dl = kuvauslista: dt on otsikko, dd sen sisältö -->
+          <dl class="route-details">
+            <dt>Lähtöpaikka</dt>
+            <dd>Knutersin pysäköintialue, Knutersintie 667.</dd>
+            <dt>Kohokohdat</dt>
+            <dd>Edustavat kuusimetsät, karut mäntykankaat ja kallioseinämät.</dd>
+            <dt>Palvelut</dt>
+            <dd>Bakunkärrin nuotiopaikka ja keittokatos kallion päällä, kuivakäymälä. Reitillä ei ole vesipistettä eikä roska-astioita.</dd>
+            <dt>Huomioi</dt>
+            <dd>Reittiä ei ylläpidetä talvella.</dd>
+          </dl>
+          <p class="mb-0"><a href="https://www.luontoon.fi/fi/reitit/knutersin-kierros-vantaa-191732">Knutersin kierros luontoon.fi-palvelussa</a></p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Sulje</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Telebergetin polku -->
+  <div class="modal fade" id="modalPorkkala" tabindex="-1" aria-labelledby="modalPorkkalaLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="modalPorkkalaLabel">Telebergetin polku</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Sulje"></button>
+        </div>
+        <div class="modal-body">
+          <!-- dl = kuvauslista: dt on otsikko, dd sen sisältö -->
+          <dl class="route-details">
+            <dt>Lähtöpaikka</dt>
+            <dd>Hirviniityn pysäköintialue, Porkkalanniemi, Kirkkonummi.</dd>
+            <dt>Kohokohdat</dt>
+            <dd>Reitti vie Telegrafbergetille, Porkkalanniemen korkeimmalle näköalapaikalle.</dd>
+            <dt>Palvelut</dt>
+            <dd>Keittokatos, nuotiopaikka ja käymälä.</dd>
+            <dt>Huomioi</dt>
+            <dd>Kalliot voivat olla liukkaita varsinkin sateen jälkeen. Reittiä ei ylläpidetä talvella.</dd>
+          </dl>
+          <p class="mb-0"><a href="https://www.luontoon.fi/porkkala">Porkkalanniemi luontoon.fi-palvelussa</a></p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Sulje</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Hyypiön polku -->
+  <div class="modal fade" id="modalLiesjarvi" tabindex="-1" aria-labelledby="modalLiesjarviLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="modalLiesjarviLabel">Hyypiön polku</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Sulje"></button>
+        </div>
+        <div class="modal-body">
+          <!-- dl = kuvauslista: dt on otsikko, dd sen sisältö -->
+          <dl class="route-details">
+            <dt>Lähtöpaikka</dt>
+            <dd>Pirttilahden pysäköintialue, Kanteluksentie 211, Tammela.</dd>
+            <dt>Kohokohdat</dt>
+            <dd>Nousu Hyypiönkalliolle, josta avautuu näkymä Tapolanjärvelle. Tapolanjärven rannalla on ruokailupöytä.</dd>
+            <dt>Palvelut</dt>
+            <dd>Kuivakäymälä Pirttilahdessa. Reitillä ei ole tulentekopaikkaa eikä vesipistettä, eikä leiriytyminen ole sallittua.</dd>
+            <dt>Huomioi</dt>
+            <dd>Suositeltu kulkusuunta on myötäpäivään. Pysy kaukana Hyypiönkallion jyrkänteiden reunoilta.</dd>
+          </dl>
+          <p class="mb-0"><a href="https://www.luontoon.fi/fi/reitit/hyypion-polku-tammela-21804">Hyypiön polku luontoon.fi-palvelussa</a></p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Sulje</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Ketunlenkki -->
+  <div class="modal fade" id="modalRepovesi" tabindex="-1" aria-labelledby="modalRepovesiLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="modalRepovesiLabel">Ketunlenkki</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Sulje"></button>
+        </div>
+        <div class="modal-body">
+          <!-- dl = kuvauslista: dt on otsikko, dd sen sisältö -->
+          <dl class="route-details">
+            <dt>Lähtöpaikka</dt>
+            <dd>Lapinsalmen pysäköintialue, Repoveden kansallispuisto, Kouvola.</dd>
+            <dt>Kohokohdat</dt>
+            <dd>Lapinsalmen riippusilta ja käsin vedettävä Ketunlossi. Reittiin voi yhdistää Katajavuoren, joka lisää matkaa 1,5 km ja yli 200 porrasaskelmaa.</dd>
+            <dt>Palvelut</dt>
+            <dd>Nuotiopaikka ja kuivakäymälä. Leiriytyminen on sallittu.</dd>
+            <dt>Huomioi</dt>
+            <dd>Ketunlossi ei liikennöi talvella, eikä reittiä voi silloin kiertää kokonaan. Salmea ei saa ylittää jäätä pitkin. Reitti on käytettävissä vain lumettomana aikana.</dd>
+          </dl>
+          <p class="mb-0"><a href="https://www.luontoon.fi/fi/reitit/ketunlenkki-kouvola-190513">Ketunlenkki luontoon.fi-palvelussa</a></p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Sulje</button>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <!-- Bootstrapin JavaScript (sisältää Popperin). Sivun lopussa, jotta HTML latautuu ensin -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
