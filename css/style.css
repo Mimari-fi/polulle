@@ -8,6 +8,51 @@ section[id] {
   scroll-margin-top: 4.5rem;
 }
 
+/* ===== Karuselli =====
+   Kuvat rajataan matalammiksi, jotta karuselli ei täytä koko näyttöä.
+   clamp(pienin, ihanne, suurin): korkeus seuraa näytön leveyttä rajojen sisällä.
+   object-fit: cover täyttää alueen kuvaa venyttämättä (reunat rajautuvat). */
+.hero-carousel img {
+  height: clamp(220px, 45vw, 520px);
+  object-fit: cover;
+}
+
+/* Kuvateksti kuvan alla (ei päällä), jotta kontrasti riittää aina */
+.hero-caption {
+  padding: 0.5rem 1rem 2.5rem; /* alaosaan tilaa pisteille */
+  font-size: 0.875rem;
+  text-align: center;
+  background-color: var(--bs-tertiary-bg);
+}
+
+/* Bootstrapin pisteet ja nuolet ovat valkoisia. Siirretään pisteet
+   kuvatekstialueelle ja tummennetaan ne, jotta ne erottuvat vaaleasta taustasta. */
+.hero-carousel .carousel-indicators {
+  margin-bottom: 0.5rem;
+}
+.hero-carousel .carousel-indicators [data-bs-target] {
+  background-color: var(--bs-body-color);
+}
+
+/* Valkoiset nuolet hukkuivat vaaleaan taivaaseen.
+   Tumma pyöreä tausta takaa kontrastin kuvasta riippumatta (WCAG 1.4.11). */
+.hero-carousel .carousel-control-prev-icon,
+.hero-carousel .carousel-control-next-icon {
+  width: 2.75rem;
+  height: 2.75rem;
+  background-color: rgba(0, 0, 0, 0.55);
+  background-size: 50%;
+  border-radius: 50%;
+}
+
+/* Nuolet eivät saa ulottua kuvatekstin päälle.
+   Bootstrap tekee nuolista puoliksi läpinäkyvät (opacity 0.5), mikä heikentää kontrastia. */
+.hero-carousel .carousel-control-prev,
+.hero-carousel .carousel-control-next {
+  bottom: 4.5rem;
+  opacity: 0.9;
+}
+
 /* Pääsisällölle ei piirretä fokusreunusta, kun ohituslinkki siirtää fokuksen sinne.
    main ei ole painike tai linkki, joten reunus vain hämäisi. */
 main:focus {
