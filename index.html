@@ -22,7 +22,8 @@
   <!-- ===== YLÄOSA JA NAVIGAATIO ===== -->
   <header class="sticky-top">
     <!-- navbar-expand-lg: alle 992 px leveydellä linkit piilotetaan hampurilaisvalikkoon -->
-    <nav class="navbar navbar-expand-lg bg-body-tertiary" aria-label="Päävalikko">
+    <!-- data-bs-theme="dark": vaaleat linkit ja ikoni tumman navin päällä -->
+    <nav class="navbar navbar-expand-lg navbar-forest" data-bs-theme="dark" aria-label="Päävalikko">
       <div class="container">
         <a class="navbar-brand fw-bold" href="#esittely">Polulle</a>
 
@@ -58,8 +59,8 @@
         <p class="lead">Viisi lyhyttä luontoreittiä, jotka ehtii kiertää aamupäivässä.</p>
 
         <!-- Ilmoitus kurssityöstä. Bootstrapin Alert-komponentti ilman sulkunappia,
-             jotta tieto ei katoa vahingossa -->
-        <div class="alert alert-info mb-0">
+             jotta tieto ei katoa vahingossa. alert-course = oma väriversio (style.css) -->
+        <div class="alert alert-course mb-0">
           <strong>Kurssityö.</strong> Sivu on tehty Digitekniikat-kurssin oppimistehtävänä.
           Reittitiedot ovat oikeita (lähde: luontoon.fi), mutta kuvat ovat kuvituskuvia
           eivätkä esitä kyseisiä reittejä. Kuvaajat on mainittu kuvien yhteydessä ja sivun lopussa.
