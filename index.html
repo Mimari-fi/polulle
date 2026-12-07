@@ -254,7 +254,7 @@
     <section id="vertailu" class="container py-5">
       <h2 class="mb-3">Reittien vertailu</h2>
       <!-- Lähde taulukon ulkopuolella: mobiilissa vieritettävän taulukon sisällä se jäisi osin piiloon -->
-      <p class="small text-body-secondary">Lähteet: luontoon.fi ja Metsähallitus, tarkistettu 7.12.2026.</p>
+      <p class="small text-body-secondary">Lähteet: luontoon.fi ja Metsähallitus, tarkistettu 7.12.2026. Vaativuus Metsähallituksen luokituksen mukaan.</p>
       <!-- Mobiilissa vieritettävä alue: tabindex="0" tuo sen näppäimistön ulottuville,
            jotta sitä voi vierittää myös nuolinäppäimillä (WCAG 2.1.1) -->
       <div class="table-responsive" tabindex="0" role="region" aria-label="Reittien vertailutaulukko">
@@ -311,10 +311,93 @@
       </div>
     </section>
 
-    <!-- Ennen lähtöä – haitari (vaihe 4) -->
+    <!-- ===== ENNEN LÄHTÖÄ – HAITARI (ACCORDION) =====
+         Ei data-bs-parent-attribuuttia → useampi kohta voi olla auki yhtä aikaa,
+         eikä aiemmin avattu sisältö katoa yllättäen. Ensimmäinen kohta on auki valmiiksi. -->
     <section id="ennen-lahtoa" class="container py-5">
-      <h2>Ennen lähtöä</h2>
-      <p>Sisältö tulossa.</p>
+      <h2 class="mb-4">Ennen lähtöä</h2>
+      <div class="accordion" id="beforeYouGo">
+
+        <!-- Kohta 1: auki (button ilman collapsed-luokkaa, sisällöllä show-luokka) -->
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#gear" aria-expanded="true" aria-controls="gear">
+              Varusteet
+            </button>
+          </h3>
+          <div id="gear" class="accordion-collapse collapse show">
+            <div class="accordion-body">
+              <ul class="mb-0">
+                <li>Sään mukainen vaatetus ja hyvät kengät. Polut voivat olla juurakkoisia ja liukkaita.</li>
+                <li>Vesi ja eväät. Monella reitillä ei ole vesipistettä.</li>
+                <li>Ladattu puhelin.</li>
+                <li>Roskapussi ja wc-paperi. Monella reitillä ei ole roska-astioita, joten roskat viedään mennessä.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kohta 2: kiinni (button collapsed, aria-expanded false, sisällöltä puuttuu show) -->
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#rights" aria-expanded="false" aria-controls="rights">
+              Jokaisenoikeudet ja retkietiketti
+            </button>
+          </h3>
+          <div id="rights" class="accordion-collapse collapse">
+            <div class="accordion-body">
+              <p><strong>Saat</strong> liikkua jalan luonnossa sekä poimia luonnonmarjoja, sieniä ja rauhoittamattomia kasveja.</p>
+              <p><strong>Et saa</strong> roskata, häiritä kotirauhaa tai eläimiä, katkoa oksia kasvavista puista etkä tehdä avotulta toisen maalle.</p>
+              <p class="mb-0">Kansallispuistoissa voi olla lisärajoituksia, joten tarkista kohteen omat säännöt.
+                Lue lisää: <a href="https://www.luontoon.fi/jokaisenoikeudet">jokaisenoikeudet</a> ja
+                <a href="https://www.luontoon.fi/retkietiketti">retkietiketti</a> (luontoon.fi).</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kohta 3 -->
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#fire" aria-expanded="false" aria-controls="fire">
+              Tulenteko
+            </button>
+          </h3>
+          <div id="fire" class="accordion-collapse collapse">
+            <div class="accordion-body">
+              <ul class="mb-0">
+                <li>Tulenteko ei kuulu jokaisenoikeuksiin. Tee tuli vain merkityille tulentekopaikoille.</li>
+                <li>Maastopalovaroituksen aikana Metsähallituksen kohteissa tulen saa sytyttää vain hormillisiin tulisijoihin.
+                  Tarkista varoitukset <a href="https://www.ilmatieteenlaitos.fi">Ilmatieteen laitokselta</a> ennen lähtöä.</li>
+                <li>Sammuta tuli huolellisesti. Hiillos voi sytyttää maastopalon vielä pitkään.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kohta 4 -->
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#safety" aria-expanded="false" aria-controls="safety">
+              Turvallisuus
+            </button>
+          </h3>
+          <div id="safety" class="accordion-collapse collapse">
+            <div class="accordion-body">
+              <ul class="mb-0">
+                <li>Lue reitin kuvaus <a href="https://www.luontoon.fi">luontoon.fi</a>-palvelusta ennen lähtöä.
+                  Tämän sivun vaativuusluokitus on karkea, ja reittikuvaus kertoo maastosta tarkemmin.</li>
+                <li>Kerro jollekulle, minne olet menossa ja milloin palaat.</li>
+                <li>Hätänumero on 112. Puhelin ei kuulu kaikkialla, esimerkiksi kaikkialla Liesjärven kansallispuistossa.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
     </section>
 
   </main>
