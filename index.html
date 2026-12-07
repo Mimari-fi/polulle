@@ -60,7 +60,7 @@
         <!-- Ilmoitus kurssityöstä. Bootstrapin Alert-komponentti ilman sulkunappia,
              jotta tieto ei katoa vahingossa -->
         <div class="alert alert-info mb-0">
-          <strong>Kurssityö.</strong> Sivu on tehty Haaga-Helian Digitekniikat-kurssin harjoitukseksi.
+          <strong>Kurssityö.</strong> Sivu on tehty Digitekniikat-kurssin oppimistehtävänä.
           Reittitiedot ovat oikeita (lähde: luontoon.fi), mutta kuvat ovat kuvituskuvia
           eivätkä esitä kyseisiä reittejä. Kuvaajat on mainittu kuvien yhteydessä ja sivun lopussa.
         </div>
@@ -137,16 +137,178 @@
       </div>
     </section>
 
-    <!-- Reitit – kortit ja modal (vaiheet 4–5) -->
+    <!-- ===== REITIT – KORTIT =====
+         row-cols-*: montako korttia rinnakkain eri näytöillä
+         (mobiili 1, ≥768 px 2, ≥992 px 3). h-100 tekee korteista rivin korkuisia. -->
     <section id="reitit" class="container py-5">
-      <h2>Reitit</h2>
-      <p>Sisältö tulossa.</p>
+      <h2 class="mb-4">Reitit</h2>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+
+        <!-- Kortti 1: Nuuksio -->
+        <div class="col">
+          <article class="card h-100">
+            <figure class="m-0">
+              <img src="img/nuuksio.webp" class="card-img-top" width="800" height="600" loading="lazy"
+                   alt="Kapea polku kulkee hämärän havumetsän läpi.">
+              <figcaption class="card-credit">Kuvituskuva: Mika Luoma / Unsplash</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3 class="card-title h5">Haukankierros</h3>
+              <p class="card-subtitle mb-2 text-body-secondary">Nuuksion kansallispuisto, Espoo</p>
+              <!-- visually-hidden: ruudunlukija lukee "Vaativuus: Vaativa", näkyvissä vain "Vaativa" -->
+              <p class="mb-2">
+                <span class="badge text-bg-danger"><span class="visually-hidden">Vaativuus: </span>Vaativa</span>
+                <span class="small ms-1">3,9 km · 1,5–2 h</span>
+              </p>
+              <p class="card-text">Vanhaa metsää ja jääkauden muovaamia rotkoja. Reitin parhaalta paikalta avautuu näkymä Myllypuron laaksoon.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Kortti 2: Sipoonkorpi -->
+        <div class="col">
+          <article class="card h-100">
+            <figure class="m-0">
+              <img src="img/sipoonkorpi.webp" class="card-img-top" width="800" height="600" loading="lazy"
+                   alt="Auringonvalo osuu sammaleiseen kuusimetsään.">
+              <figcaption class="card-credit">Kuvituskuva: Sini Tiainen / Unsplash</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3 class="card-title h5">Knutersin kierros</h3>
+              <p class="card-subtitle mb-2 text-body-secondary">Sipoonkorven kansallispuisto, Vantaa ja Sipoo</p>
+              <p class="mb-2">
+                <span class="badge text-bg-success"><span class="visually-hidden">Vaativuus: </span>Helppo</span>
+                <span class="small ms-1">4 km · 1–2 h</span>
+              </p>
+              <p class="card-text">Kuusikoita, karuja mäntykankaita ja kallioseinämiä. Bakunkärrin nuotiopaikalla voi pitää evästauon.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Kortti 3: Porkkala -->
+        <div class="col">
+          <article class="card h-100">
+            <figure class="m-0">
+              <img src="img/porkkala.webp" class="card-img-top" width="800" height="600" loading="lazy"
+                   alt="Pitkospuut kulkevat kuivan ruovikon halki pilvisenä päivänä.">
+              <figcaption class="card-credit">Kuvituskuva: Henry Schneider / Unsplash</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3 class="card-title h5">Telebergetin polku</h3>
+              <p class="card-subtitle mb-2 text-body-secondary">Porkkalanniemi, Kirkkonummi</p>
+              <p class="mb-2">
+                <span class="badge text-bg-success"><span class="visually-hidden">Vaativuus: </span>Helppo</span>
+                <span class="small ms-1">2,2 km · n. 1 h</span>
+              </p>
+              <p class="card-text">Lyhyt polku Porkkalanniemen rannikkoluonnossa. Matkan varrella avautuu merinäkymiä.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Kortti 4: Liesjärvi -->
+        <div class="col">
+          <article class="card h-100">
+            <figure class="m-0">
+              <img src="img/liesjarvi.webp" class="card-img-top" width="800" height="600" loading="lazy"
+                   alt="Lehtipuun oksat roikkuvat tyynen järven yllä.">
+              <figcaption class="card-credit">Kuvituskuva: Nicolas Messifet / Unsplash</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3 class="card-title h5">Hyypiön polku</h3>
+              <p class="card-subtitle mb-2 text-body-secondary">Liesjärven kansallispuisto, Tammela</p>
+              <p class="mb-2">
+                <span class="badge text-bg-warning"><span class="visually-hidden">Vaativuus: </span>Keskivaativa</span>
+                <span class="small ms-1">2,9 km · n. 1 h</span>
+              </p>
+              <p class="card-text">Vaihtelevaa maastoa ja nousu Hyypiönkalliolle, josta avautuu näkymä Tapolanjärvelle.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Kortti 5: Repovesi -->
+        <div class="col">
+          <article class="card h-100">
+            <figure class="m-0">
+              <img src="img/repovesi.webp" class="card-img-top" width="800" height="600" loading="lazy"
+                   alt="Metsälampi, jonka rannoilla kasvaa havupuita kallioiden päällä.">
+              <figcaption class="card-credit">Kuvituskuva: Markus Tourunen / Unsplash</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3 class="card-title h5">Ketunlenkki</h3>
+              <p class="card-subtitle mb-2 text-body-secondary">Repoveden kansallispuisto, Kouvola</p>
+              <p class="mb-2">
+                <span class="badge text-bg-success"><span class="visually-hidden">Vaativuus: </span>Helppo</span>
+                <span class="small ms-1">3,6 km · 1–2 h</span>
+              </p>
+              <p class="card-text">Repoveden suosituin reitti: suojaisia järviä, jyrkkiä kallioita, Lapinsalmen riippusilta ja käsin vedettävä lossi.</p>
+            </div>
+          </article>
+        </div>
+
+      </div>
     </section>
 
-    <!-- Vertailu – taulukko (vaihe 4) -->
+    <!-- ===== VERTAILU – TAULUKKO =====
+         table-responsive: kapealla näytöllä taulukkoa voi vierittää sivusuunnassa.
+         scope kertoo ruudunlukijalle, onko otsikko sarakkeen (col) vai rivin (row) otsikko. -->
     <section id="vertailu" class="container py-5">
-      <h2>Reittien vertailu</h2>
-      <p>Sisältö tulossa.</p>
+      <h2 class="mb-3">Reittien vertailu</h2>
+      <!-- Lähde taulukon ulkopuolella: mobiilissa vieritettävän taulukon sisällä se jäisi osin piiloon -->
+      <p class="small text-body-secondary">Lähteet: luontoon.fi ja Metsähallitus, tarkistettu 7.12.2026.</p>
+      <!-- Mobiilissa vieritettävä alue: tabindex="0" tuo sen näppäimistön ulottuville,
+           jotta sitä voi vierittää myös nuolinäppäimillä (WCAG 2.1.1) -->
+      <div class="table-responsive" tabindex="0" role="region" aria-label="Reittien vertailutaulukko">
+        <table class="table table-striped align-middle route-table">
+          <!-- caption nimeää taulukon ruudunlukijalle. Näkyvä otsikko on jo h2:ssa, joten piilotetaan -->
+          <caption class="visually-hidden">Viiden päiväreitin pituus, kesto ja vaativuus</caption>
+          <thead>
+            <tr>
+              <th scope="col">Reitti</th>
+              <th scope="col">Alue</th>
+              <th scope="col">Pituus</th>
+              <th scope="col">Arvioitu kesto</th>
+              <th scope="col">Vaativuus</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Haukankierros</th>
+              <td>Nuuksio, Espoo</td>
+              <td>3,9 km</td>
+              <td>1,5–2 h</td>
+              <td><span class="badge text-bg-danger">Vaativa</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Knutersin kierros</th>
+              <td>Sipoonkorpi, Vantaa ja Sipoo</td>
+              <td>4 km</td>
+              <td>1–2 h</td>
+              <td><span class="badge text-bg-success">Helppo</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Telebergetin polku</th>
+              <td>Porkkalanniemi, Kirkkonummi</td>
+              <td>2,2 km</td>
+              <td>n. 1 h</td>
+              <td><span class="badge text-bg-success">Helppo</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Hyypiön polku</th>
+              <td>Liesjärvi, Tammela</td>
+              <td>2,9 km</td>
+              <td>n. 1 h</td>
+              <td><span class="badge text-bg-warning">Keskivaativa</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Ketunlenkki</th>
+              <td>Repovesi, Kouvola</td>
+              <td>3,6 km</td>
+              <td>1–2 h</td>
+              <td><span class="badge text-bg-success">Helppo</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </section>
 
     <!-- Ennen lähtöä – haitari (vaihe 4) -->
@@ -158,7 +320,7 @@
   </main>
 
   <!-- ===== ALAOSA ===== -->
-  <footer class="bg-body-tertiary py-4 mt-5">
+  <footer class="site-footer bg-body-tertiary py-4 mt-5">
     <div class="container">
       <p class="mb-1">Polulle – Bootstrap 5 -kurssityö, Digitekniikat 2026.</p>
       <p class="small">Reittitiedot ovat suuntaa-antavia. Tarkista ajantasaiset tiedot

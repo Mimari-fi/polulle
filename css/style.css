@@ -53,6 +53,38 @@ section[id] {
   opacity: 0.9;
 }
 
+/* ===== Reittikortit ===== */
+
+/* Kuvaajan maininta korttikuvan alla */
+.card-credit {
+  padding: 0.25rem 1rem;
+  font-size: 0.8rem;
+  color: var(--bs-secondary-color);
+  background-color: var(--bs-tertiary-bg);
+}
+
+/* ===== Footer =====
+   Bootstrapin linkkiväri (#0d6efd) jää harmaalla taustalla hieman alle
+   vaaditun kontrastin 4,5:1 (WCAG 1.4.3). Tummempi sininen korjaa sen. */
+.site-footer a {
+  color: var(--bs-link-hover-color);
+}
+
+/* Korttikuvan height-attribuutti (600) jäisi muuten voimaan, kun leveys pienenee,
+   ja kuva venyisi. height: auto + aspect-ratio pitää suhteen 4:3. */
+.card-img-top {
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+/* ===== Vertailutaulukko =====
+   Pituus ja kesto (3. ja 4. sarake) eivät saa katketa kahdelle riville ("3,9 / km") */
+.route-table td:nth-child(3),
+.route-table td:nth-child(4) {
+  white-space: nowrap;
+}
+
 /* Pääsisällölle ei piirretä fokusreunusta, kun ohituslinkki siirtää fokuksen sinne.
    main ei ole painike tai linkki, joten reunus vain hämäisi. */
 main:focus {
