@@ -70,7 +70,10 @@
       <!-- ===== KUVAKARUSELLI =====
            Ei data-bs-ride-attribuuttia → kuvat eivät vaihdu itsestään (WCAG 2.2.2).
            Koko sivun levyinen, siksi containerin ulkopuolella. -->
-      <div id="heroCarousel" class="carousel slide hero-carousel" aria-label="Kuvituskuvia suomalaisesta luonnosta">
+      <!-- role="region" + aria-roledescription: karusellilla on rooli, joten sille saa antaa nimen (aria-label).
+           Ruudunlukija lukee esim. "Kuvituskuvia suomalaisesta luonnosta, karuselli" (W3C:n karusellimalli). -->
+      <div id="heroCarousel" class="carousel slide hero-carousel" role="region"
+           aria-roledescription="karuselli" aria-label="Kuvituskuvia suomalaisesta luonnosta">
 
         <!-- Pisteet: näyttävät, monesko kuva on menossa, ja vievät suoraan kuvaan -->
         <div class="carousel-indicators">
@@ -460,12 +463,14 @@
   <!-- ===== MODALIT (lisäkomponentti) =====
        Viisi erillistä modalia, yksi per reitti. Sijoitettu mainin ja footerin jälkeen
        sivun ylimmälle tasolle, kuten Bootstrapin ohje neuvoo (ei z-index-ongelmia).
+       role="dialog": ikkunalla on rooli jo HTML:ssä. Bootstrapin oma esimerkki jättää sen JavaScriptin
+       lisättäväksi, mutta silloin HTML ei ole validia (aria-labelledby roolittomassa divissä).
        tabindex="-1": Bootstrap voi siirtää fokuksen ikkunaan.
        aria-labelledby: ruudunlukija lukee ikkunan nimeksi sen otsikon.
        modal-dialog-scrollable: pitkä sisältö vierittyy ikkunan sisällä. -->
 
   <!-- Modal: Haukankierros -->
-  <div class="modal fade" id="modalNuuksio" tabindex="-1" aria-labelledby="modalNuuksioLabel" aria-hidden="true">
+  <div class="modal fade" role="dialog" id="modalNuuksio" tabindex="-1" aria-labelledby="modalNuuksioLabel" aria-hidden="true">
     <div class="modal-dialog modal-dialog-scrollable">
       <div class="modal-content">
         <div class="modal-header">
@@ -494,7 +499,7 @@
   </div>
 
   <!-- Modal: Knutersin kierros -->
-  <div class="modal fade" id="modalSipoonkorpi" tabindex="-1" aria-labelledby="modalSipoonkorpiLabel" aria-hidden="true">
+  <div class="modal fade" role="dialog" id="modalSipoonkorpi" tabindex="-1" aria-labelledby="modalSipoonkorpiLabel" aria-hidden="true">
     <div class="modal-dialog modal-dialog-scrollable">
       <div class="modal-content">
         <div class="modal-header">
@@ -523,7 +528,7 @@
   </div>
 
   <!-- Modal: Telebergetin polku -->
-  <div class="modal fade" id="modalPorkkala" tabindex="-1" aria-labelledby="modalPorkkalaLabel" aria-hidden="true">
+  <div class="modal fade" role="dialog" id="modalPorkkala" tabindex="-1" aria-labelledby="modalPorkkalaLabel" aria-hidden="true">
     <div class="modal-dialog modal-dialog-scrollable">
       <div class="modal-content">
         <div class="modal-header">
@@ -552,7 +557,7 @@
   </div>
 
   <!-- Modal: Hyypiön polku -->
-  <div class="modal fade" id="modalLiesjarvi" tabindex="-1" aria-labelledby="modalLiesjarviLabel" aria-hidden="true">
+  <div class="modal fade" role="dialog" id="modalLiesjarvi" tabindex="-1" aria-labelledby="modalLiesjarviLabel" aria-hidden="true">
     <div class="modal-dialog modal-dialog-scrollable">
       <div class="modal-content">
         <div class="modal-header">
@@ -581,7 +586,7 @@
   </div>
 
   <!-- Modal: Ketunlenkki -->
-  <div class="modal fade" id="modalRepovesi" tabindex="-1" aria-labelledby="modalRepovesiLabel" aria-hidden="true">
+  <div class="modal fade" role="dialog" id="modalRepovesi" tabindex="-1" aria-labelledby="modalRepovesiLabel" aria-hidden="true">
     <div class="modal-dialog modal-dialog-scrollable">
       <div class="modal-content">
         <div class="modal-header">
