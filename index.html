@@ -53,7 +53,7 @@
   <!-- tabindex="-1": ohituslinkki voi siirtää fokuksen tänne -->
   <main id="sisalto" tabindex="-1">
 
-    <!-- Esittely + kuvakaruselli (vaihe 4) -->
+    <!-- ===== ESITTELY: otsikko, kurssityöilmoitus ja kuvakaruselli ===== -->
     <section id="esittely">
       <div class="container pt-5 pb-4">
         <h1>Polulle – Etelä-Suomen päiväreitit</h1>
@@ -70,12 +70,11 @@
 
       <!-- ===== KUVAKARUSELLI =====
            Ei data-bs-ride-attribuuttia → kuvat eivät vaihdu itsestään (WCAG 2.2.2).
-           Koko sivun levyinen, siksi containerin ulkopuolella. -->
-      <!-- role="region" + aria-roledescription: karusellilla on rooli, joten sille saa antaa nimen (aria-label).
+           Koko sivun levyinen, siksi containerin ulkopuolella.
+           role="region" + aria-roledescription: karusellilla on rooli, joten sille saa antaa nimen (aria-label).
            Ruudunlukija lukee esim. "Kuvituskuvia suomalaisesta luonnosta, karuselli" (W3C:n karusellimalli). -->
       <div id="heroCarousel" class="carousel slide hero-carousel" role="region"
            aria-roledescription="karuselli" aria-label="Kuvituskuvia suomalaisesta luonnosta">
-
         <div class="carousel-inner">
           <!-- figure + figcaption: kuva ja sen kuvateksti kuuluvat yhteen -->
           <div class="carousel-item active">
@@ -407,7 +406,7 @@
               <ul class="mb-0">
                 <li>Tulenteko ei kuulu jokaisenoikeuksiin. Tee tuli vain merkityille tulentekopaikoille.</li>
                 <li>Maastopalovaroituksen aikana Metsähallituksen kohteissa tulen saa sytyttää vain hormillisiin tulisijoihin.
-                  Tarkista varoitukset <a href="https://www.ilmatieteenlaitos.fi">Ilmatieteen laitokselta</a> ennen lähtöä.</li>
+                  Tarkista varoitukset <a href="https://www.ilmatieteenlaitos.fi/varoitukset">Ilmatieteen laitokselta</a> ennen lähtöä.</li>
                 <li>Sammuta tuli huolellisesti. Hiillos voi sytyttää maastopalon vielä pitkään.</li>
               </ul>
             </div>
@@ -550,7 +549,7 @@
             <dt>Huomioi</dt>
             <dd>Kalliot voivat olla liukkaita varsinkin sateen jälkeen. Reittiä ei ylläpidetä talvella.</dd>
           </dl>
-          <p class="mb-0"><a href="https://www.luontoon.fi/porkkala">Porkkalanniemi luontoon.fi-palvelussa</a></p>
+          <p class="mb-0"><a href="https://www.luontoon.fi/fi/kohteet/porkkalanniemen-virkistys-ja-luonnonsuojelualue-kirkkonummi-510650">Porkkalanniemi luontoon.fi-palvelussa</a></p>
         </div>
         <div class="modal-footer">
           <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Sulje</button>
