@@ -29,7 +29,7 @@ Lisäksi Alert (kurssityöilmoitus) ja Badge (vaativuustunnisteet).
 
 ## Saavutettavuus
 
-Tavoitteena WCAG 2.2 AA. Testattu W3C-validaattorilla (0 virhettä), WAVElla, axe-coren testeillä, näppäimistöllä, mobiilissa, 200 % zoomilla ja PageSpeed Insightsilla (mobiili: 96 / 100 / 100 / 100).
+Tavoitteena WCAG 2.2 AA. Testattu W3C-validaattorilla (0 virhettä), WAVElla, axe-coren testeillä, näppäimistöllä, mobiilissa, 200 % zoomilla ja PageSpeed Insightsilla (mobiili: 96-98 / 100 / 100 / 100).
 
 ## Tiedostot
 
