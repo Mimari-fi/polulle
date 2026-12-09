@@ -25,7 +25,8 @@
     <!-- data-bs-theme="dark": vaaleat linkit ja ikoni tumman navin päällä -->
     <nav class="navbar navbar-expand-lg navbar-forest" data-bs-theme="dark" aria-label="Päävalikko">
       <div class="container">
-        <a class="navbar-brand fw-bold" href="#esittely">Polulle</a>
+        <!-- "./" = sivun oma osoite: vie alkuun ilman #-loppua osoiterivillä -->
+        <a class="navbar-brand fw-bold" href="./">Polulle</a>
 
         <!-- Hampurilaisnappi. data-bs-target osoittaa valikon id:hen (#mainNav) -->
         <button class="navbar-toggler" type="button"
@@ -75,14 +76,6 @@
       <div id="heroCarousel" class="carousel slide hero-carousel" role="region"
            aria-roledescription="karuselli" aria-label="Kuvituskuvia suomalaisesta luonnosta">
 
-        <!-- Pisteet: näyttävät, monesko kuva on menossa, ja vievät suoraan kuvaan -->
-        <div class="carousel-indicators">
-          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0"
-                  class="active" aria-current="true" aria-label="Kuva 1"></button>
-          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Kuva 2"></button>
-          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Kuva 3"></button>
-        </div>
-
         <div class="carousel-inner">
           <!-- figure + figcaption: kuva ja sen kuvateksti kuuluvat yhteen -->
           <div class="carousel-item active">
@@ -117,6 +110,16 @@
           <span class="carousel-control-next-icon" aria-hidden="true"></span>
           <span class="visually-hidden">Seuraava kuva</span>
         </button>
+
+        <!-- Pisteet: näyttävät, monesko kuva on menossa, ja vievät suoraan kuvaan.
+             Koodissa nuolten JÄLKEEN, jotta Tab-järjestys on nuolet → pisteet → seuraava osio.
+             Näkyvä paikka (kuvan alla) tulee CSS:stä, joten järjestyksen muutos ei näy. -->
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0"
+                  class="active" aria-current="true" aria-label="Kuva 1"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Kuva 2"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Kuva 3"></button>
+        </div>
       </div>
     </section>
 

@@ -163,6 +163,24 @@ section[id] {
   border-radius: 50%;
 }
 
+/* Bootstrap poistaa nuolinapeilta fokusreunuksen (outline: 0), jolloin näppäimistön
+   käyttäjä ei näe, missä fokus on (WCAG 2.4.7). Palautetaan näkyvä fokus:
+   valkoinen rengas + tumma ulkorengas näkyy sekä vaalean että tumman kuvan päällä. */
+.hero-carousel .carousel-control-prev:focus-visible .carousel-control-prev-icon,
+.hero-carousel .carousel-control-next:focus-visible .carousel-control-next-icon {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 5px var(--forest-900);
+}
+
+/* Nuolinappien ruudunlukijateksti ("Edellinen kuva") on Bootstrapissa valkoinen.
+   Teksti on piilotettu, mutta WAVE mittaa sen kontrastin vaaleaa taustaa vasten
+   ja ilmoittaa virheen. Tumma väri poistaa turhan virheen eikä muuta mitään näkyvää. */
+.hero-carousel .carousel-control-prev,
+.hero-carousel .carousel-control-next {
+  color: var(--ink);
+}
+
 /* Nuolet eivät saa ulottua kuvatekstin päälle.
    Bootstrap tekee nuolista puoliksi läpinäkyvät (opacity 0.5), mikä heikentää kontrastia. */
 .hero-carousel .carousel-control-prev,
